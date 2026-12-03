@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1079,
+  "structure": "umbrella",
+  "slug": "toowoombaseo-com-106",
+  "project": "seo-services-toowoomba-red-flags-65517c38106bae46cf68facd9d9d9a",
+  "parent_t1_ref": "toowoombaseo-com-152",
+  "node_role": "feeder",
+  "money_target": "toowoombaseo.com.au",
+  "primary_kw": "seo services toowoomba red flags",
+  "intended_url": "https://sitesau.github.io/toowoombaseo-com-106/",
+  "tier": "T2",
+  "writeback_nonce": "9440b6d8872d1368",
+  "links": [
+    {
+      "target_url": "https://aumedia.neocities.org/seo-services-toowoomba-what-to-expect-8d60c6b17d2a2edfb5fd53c7f/",
+      "anchor": "a guide to seo services toowoomba what to expect",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "partial"
+    }
+  ]
+}
